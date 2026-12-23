@@ -1,0 +1,11 @@
+{
+  "name": "النادي",
+  "short_name": "النادي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e1411",
+  "theme_color": "#101613",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}
